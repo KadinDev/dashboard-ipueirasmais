@@ -3,3 +3,7 @@ project_id = "ipueirasmais"
 [functions.refresh-weather]
 # Autorizacao obrigatoria no handler via segredo exclusivo do agendamento.
 verify_jwt = false
+
+[functions.dispatch-push]
+# Mandatory x-push-cron-secret verification inside the handler.
+verify_jwt = false
