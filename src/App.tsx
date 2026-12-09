@@ -5713,11 +5713,11 @@ function PushSection({
       </EditorCard>
 
       <ResourceTable
-        title="Push no dispositivo"
+        title="Push no dispositivo — 20 mais recentes"
         empty="Nenhuma campanha push preparada ainda."
         headers={["Título", "Público", "Status", "Cobrança", "Envio"]}
       >
-        {pushCampaigns.map((item) => (
+        {pushCampaigns.slice(0, 20).map((item) => (
           <tr key={item.id}>
             <td>
               <strong>{item.title}</strong>
